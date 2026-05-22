@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Dev-Assistant"
+  short_description: "Android 原生开发任务的探索、实现、验证与交付助手，现代优先兼容遗留项目"
+  default_prompt: "Use $android-dev-assistant to handle an Android task with Kotlin, Compose, Gradle, testing, and review discipline."

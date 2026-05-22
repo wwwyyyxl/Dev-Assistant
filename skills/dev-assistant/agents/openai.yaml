@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev-Assistant"
+  short_description: "通用全栈开发任务的探索、实现、验证与交付助手，减少猜测和过度设计"
+  default_prompt: "Use $dev-assistant to plan, implement, verify, review, and deliver a coding task with disciplined engineering workflow."

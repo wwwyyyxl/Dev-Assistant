@@ -1,0 +1,4 @@
+interface:
+  display_name: "HarmonyOS Dev-Assistant"
+  short_description: "HarmonyOS ArkTS 与 ArkUI 开发任务的探索、实现、验证与交付助手"
+  default_prompt: "Use $harmonyos-dev-assistant to handle a HarmonyOS ArkTS and ArkUI task with official-doc-grounded engineering discipline."
